@@ -1,8 +1,6 @@
 <template>
   <div>
-    <h1>Pagina HOME</h1>
-
-    
+    <h1>Pagina HOME</h1>    
     
   </div>
 </template>
